@@ -61685,7 +61685,7 @@ if(b6.Q)l=A.by(A.M("\u05e0\u05e1\u05d5 \u05e9\u05d5\u05d1",a4,a4,a4,a4,$.aB().cI
 else{l=b6.z
 g=l==null
 e=g?"\u05d8\u05d5\u05e2\u05df \u05e8\u05d9\u05d1\u05d9\u05dd":""+l.a+" \u05e8\u05d9\u05d1\u05d9\u05dd \u05d4\u05d7\u05d5\u05d3\u05e9, "+l.b+" \u05de\u05ea\u05d7\u05d9\u05dc\u05ea \u05d4\u05e9\u05e0\u05d4"
-l=g?a5:""+l.a+" / "+l.b
+l=g?a5:""+l.b+" / "+l.a
 l=A.M(l,B.afh,a4,a4,a4,$.aB().bb(B.e,20,1.1),a4,B.L,a4)
 l=new A.ew(B.y,a4,a4,new A.jn(B.aD,B.y,new A.hO(new A.or(a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,e,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,B.o,a4,a4,a4,a4),!1,!1,a4,!1,!1,l,a4),a4),a4)}b4.push(A.aR(l,a4,f))}d=j==="\u05d4\u05d9\u05d9\u05e0\u05d5\n\u05e7\u05e8\u05d5\u05d1\u05d9\u05dd"
 c=j==="\u05d4\u05d5\u05e6\u05d0\u05d5\u05ea\n\u05d3\u05d9\u05d9\u05d8\u05d9\u05dd"
@@ -61703,15 +61703,15 @@ else{l=c?p:q
 a1=l}a2=A.ls(a8,"en")
 if(b){l=b6.d
 if(l==null)a3=a5
-else{l=A.b2K(l,A.a0(new A.al(Date.now(),0,!1)))
+else{l=B.b.lC(l,0,new A.aTA())
 l=A.ls(a8,"en").cY(l/100)
 g=b6.d
 g.toString
-g=B.b.lC(g,0,new A.aTA())
+g=A.b2K(g,A.a0(new A.al(Date.now(),0,!1)))
 g=l+" / "+A.ls(a8,"en").cY(g/100)+" \u20aa"
 a3=g}}else if(c){l=b6.ax
-l=l==null?a5:a2.cY(l.a/100)+" / "+a2.cY(b6.ax.b/100)+" \u20aa"
-a3=l}else{l=a==null?a5:""+a.a+" / "+a.b
+l=l==null?a5:a2.cY(l.b/100)+" / "+a2.cY(b6.ax.a/100)+" \u20aa"
+a3=l}else{l=a==null?a5:""+a.b+" / "+a.a
 a3=l}l=k.a
 g=l+8
 f=k.b+65
