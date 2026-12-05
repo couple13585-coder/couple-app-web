@@ -1,0 +1,5 @@
+City data: GeoNames, https://www.geonames.org/
+Source: https://download.geonames.org/export/dump/cities500.zip
+License: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Downloaded 2026-12-05; extracted names, Hebrew aliases, coordinates and region names, grouped by country and sorted by population.
+Includes settlements over 500 residents and administrative seats; missing places can be entered manually.
