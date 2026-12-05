@@ -1,0 +1,4 @@
+Geocoding: Photon (https://photon.komoot.io/).
+Location data: Copyright OpenStreetMap contributors, available under the Open Database License (ODbL).
+https://www.openstreetmap.org/copyright
+Only city/country search terms are submitted, upon explicit user search.
