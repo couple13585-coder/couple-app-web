@@ -42,7 +42,7 @@ _flutter.buildConfig = {"engineRevision":"06a2e2a110089dff50fe635cffd2a61e1b24fb
 
 
 // Each release loads its own entrypoint URL instead of a cached older build.
-const releaseVersion = "2e465c0fb2e9";
+const releaseVersion = "0925af0dba58";
 for (const build of _flutter.buildConfig.builds) {
   if (build.mainJsPath) {
     build.mainJsPath += '?release=' + releaseVersion;
