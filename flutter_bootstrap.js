@@ -44,7 +44,7 @@ _flutter.buildConfig = {"engineRevision":"06a2e2a110089dff50fe635cffd2a61e1b24fb
 // Each release loads its own entrypoint URL instead of a cached older build.
 // Flutter emits null when its service worker is disabled. Never reuse a
 // release=null entrypoint URL, which can leave installed apps on older code.
-const releaseVersion = "f5c0e5bded9b5fcf859677907387761bd66587cfe5d3f9284fe3c8740f84f027";
+const releaseVersion = null /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */ ?? Date.now();
 for (const build of _flutter.buildConfig.builds) {
   if (build.mainJsPath) {
     build.mainJsPath += '?release=' + releaseVersion;
